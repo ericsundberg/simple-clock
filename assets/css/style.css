@@ -1,0 +1,380 @@
+* {
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Archivo Local";
+  src: url("../fonts/archivo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Courier Prime Local";
+  src: url("../fonts/courier-prime.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-bg: #212121;
+  --color-panel: #181818;
+  --color-input: #303030;
+  --color-text: #ddeace;
+  --color-accent: #fa423e;
+  --color-border: #4a4a4a;
+  --color-muted-border: #333;
+  --color-muted-text: #b7c4aa;
+  --space-page: clamp(0.75rem, 2vmin, 1.25rem);
+  --control-height: 2.5rem;
+  --font-system: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-page: var(--font-system);
+
+  font-family: var(--font-page);
+}
+
+body.font-archivo {
+  --font-page: "Archivo Local", var(--font-system);
+}
+
+body.font-courier-prime {
+  --font-page: "Courier Prime Local", "Courier New", monospace;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  line-height: 1.4;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-family: var(--font-page);
+  overflow: hidden;
+}
+
+body.theme-light {
+  --color-bg: #ddeace;
+  --color-panel: #f5f8f1;
+  --color-input: #ffffff;
+  --color-text: #181818;
+  --color-accent: #b9211e;
+  --color-border: #a8b19d;
+  --color-muted-border: #c9d2bf;
+  --color-muted-text: #4a5542;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.font-control {
+  display: block;
+  min-width: 0;
+  max-width: 45vw;
+  pointer-events: auto;
+}
+
+.app-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: clamp(0.4rem, 1.5vmin, 0.75rem);
+  max-width: calc(100vw - (var(--space-page) * 2) - var(--control-height) - clamp(0.4rem, 1.5vmin, 0.75rem));
+}
+
+.app-controls[hidden] {
+  display: none;
+}
+
+.app-header {
+  position: fixed;
+  top: var(--space-page);
+  right: var(--space-page);
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: clamp(0.4rem, 1.5vmin, 0.75rem);
+  max-width: calc(100vw - (var(--space-page) * 2));
+}
+
+.control-button,
+.control-select {
+  min-width: 0;
+  max-width: 45vw;
+  height: var(--control-height);
+  padding: 0 clamp(0.65rem, 2vmin, 1rem);
+  overflow: hidden;
+  color: var(--color-text);
+  background-color: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.menu-toggle {
+  display: grid;
+  place-items: center;
+  flex: 0 0 var(--control-height);
+  width: var(--control-height);
+  height: var(--control-height);
+  padding: 0;
+  color: var(--color-text);
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.menu-toggle::before {
+  content: "#";
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  font-family: var(--font-system);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  transform-origin: center center;
+}
+
+.app-header:not(.is-open) .menu-toggle::before {
+  animation: menu-toggle-spin 10s linear infinite;
+}
+
+.app-header.is-open .menu-toggle::before {
+  content: "×";
+  animation: none;
+  font-size: 1.45rem;
+  font-weight: 400;
+}
+
+@keyframes menu-toggle-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.control-button {
+  background-image: none;
+}
+
+.control-select {
+  width: 100%;
+  padding-right: clamp(1.9rem, 4vmin, 2.4rem);
+  color-scheme: dark;
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--color-muted-text) 50%),
+    linear-gradient(135deg, var(--color-muted-text) 50%, transparent 50%);
+  background-position:
+    calc(100% - 1rem) 50%,
+    calc(100% - 0.7rem) 50%;
+  background-size:
+    0.35rem 0.35rem,
+    0.35rem 0.35rem;
+  background-repeat: no-repeat;
+}
+
+body.theme-light .control-select {
+  color-scheme: light;
+}
+
+.control-button:hover,
+.control-button:focus-visible,
+.control-select:hover,
+.control-select:focus-visible {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.menu-toggle:hover,
+.menu-toggle:focus-visible {
+  color: var(--color-accent);
+  outline: none;
+}
+
+.menu-toggle:focus-visible {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent), transparent 70%);
+}
+
+.control-button:focus-visible,
+.control-select:focus-visible {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent), transparent 60%);
+}
+
+.clock-shell {
+  display: grid;
+  place-items: center;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  padding: calc(var(--control-height) + (var(--space-page) * 2)) var(--space-page) var(--space-page);
+}
+
+.clock-panel {
+  display: grid;
+  gap: clamp(0.35rem, 1.25vmin, 0.85rem);
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+}
+
+.clock-time,
+.clock-date,
+.noscript-message {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: clip;
+}
+
+.clock-time {
+  color: var(--color-text);
+  font-size: clamp(2.35rem, 13vw, 12.25vh);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.025em;
+  font-variant-numeric: tabular-nums;
+}
+
+.clock-date {
+  color: var(--color-muted-text);
+  font-size: clamp(1rem, 4.5vw, 4.25vh);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.noscript-message {
+  margin: 0;
+  color: var(--color-muted-text);
+  font-size: clamp(0.85rem, 2.5vw, 1rem);
+}
+
+::selection {
+  color: var(--color-bg);
+  background: var(--color-accent);
+}
+
+@supports not (height: 100dvh) {
+  body,
+  .clock-shell {
+    min-height: 100vh;
+    height: 100vh;
+  }
+}
+
+@supports not (color: color-mix(in srgb, red, transparent 60%)) {
+  .menu-toggle:focus-visible,
+  .control-button:focus-visible,
+  .control-select:focus-visible {
+    box-shadow: 0 0 0 3px var(--color-border);
+  }
+}
+
+@media (max-width: 420px) {
+  :root {
+    --control-height: 2.25rem;
+  }
+
+  .app-header {
+    gap: 0.35rem;
+  }
+
+  .app-controls {
+    gap: 0.35rem;
+    max-width: calc(100vw - (var(--space-page) * 2) - var(--control-height) - 0.35rem);
+  }
+
+  .menu-toggle {
+    font-size: 1rem;
+  }
+
+  .control-button,
+  .control-select {
+    padding: 0 0.65rem;
+    font-size: 0.9rem;
+  }
+
+  .control-select {
+    padding-right: 1.85rem;
+  }
+
+  .clock-time {
+    font-size: clamp(1.8rem, 12.4vw, 10.5vh);
+    letter-spacing: 0.015em;
+  }
+
+  .clock-date {
+    font-size: clamp(0.85rem, 4vw, 3.5vh);
+  }
+}
+
+@media (max-height: 330px) {
+  :root {
+    --space-page: 0.5rem;
+    --control-height: 2rem;
+  }
+
+  .menu-toggle {
+    font-size: 0.95rem;
+  }
+
+  .control-button,
+  .control-select {
+    padding: 0 0.6rem;
+    font-size: 0.85rem;
+  }
+
+  .control-select {
+    padding-right: 1.75rem;
+  }
+
+  .clock-shell {
+    padding-top: calc(var(--control-height) + 0.75rem);
+  }
+
+  .clock-panel {
+    gap: 0.25rem;
+  }
+
+  .clock-time {
+    font-size: clamp(1.65rem, 10.25vw, 16.5vh);
+    letter-spacing: 0.015em;
+  }
+
+  .clock-date {
+    font-size: clamp(0.8rem, 3vw, 5vh);
+  }
+}
