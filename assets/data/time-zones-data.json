@@ -1,0 +1,2191 @@
+[
+    {
+        "abbreviation": "A",
+        "name": "Alfa Time Zone",
+        "location": "",
+        "offsets": [
+            "UTC +1"
+        ]
+    },
+    {
+        "abbreviation": "ACDT",
+        "name": "Australian Central Daylight Time",
+        "location": "",
+        "offsets": [
+            "UTC +10:30"
+        ]
+    },
+    {
+        "abbreviation": "ACST",
+        "name": "Australian Central Standard Time",
+        "location": "",
+        "offsets": [
+            "UTC +9:30"
+        ]
+    },
+    {
+        "abbreviation": "ACT",
+        "name": "Acre Time",
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "ACT",
+        "name": "Australian Central Time",
+        "location": "",
+        "offsets": [
+            "UTC +9:30",
+            "+10:30"
+        ]
+    },
+    {
+        "abbreviation": "ACWST",
+        "name": "Australian Central Western Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8:45"
+        ]
+    },
+    {
+        "abbreviation": "ADT",
+        "name": "Atlantic Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "ADT",
+        "name": "Arabia Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "AEDT",
+        "name": "Australian Eastern Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "AEST",
+        "name": "Australian Eastern Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10"
+        ]
+    },
+    {
+        "abbreviation": "AET",
+        "name": "Australian Eastern Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10",
+            "+11"
+        ]
+    },
+    {
+        "abbreviation": "AFT",
+        "name": "Afghanistan Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4:30"
+        ]
+    },
+    {
+        "abbreviation": "AKDT",
+        "name": "Alaska Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -8"
+        ]
+    },
+    {
+        "abbreviation": "AKST",
+        "name": "Alaska Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -9"
+        ]
+    },
+    {
+        "abbreviation": "ALMT",
+        "name": "Alma-Ata Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "AMST",
+        "name": "Amazon Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "AMST",
+        "name": "Armenia Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "AMT",
+        "name": "Amazon Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "AMT",
+        "name": "Armenia Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "ANAST",
+        "name": "Anadyr Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "ANAT",
+        "name": "Anadyr Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "AoE",
+        "name": "Anywhere on Earth",
+        
+        "location": "",
+        "offsets": [
+            "UTC -12"
+        ]
+    },
+    {
+        "abbreviation": "AQTT",
+        "name": "Aqtobe Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "ART",
+        "name": "Argentina Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "AST",
+        "name": "Atlantic Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "AST",
+        "name": "Arabia Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3"
+        ]
+    },
+    {
+        "abbreviation": "AT",
+        "name": "Atlantic Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4",
+            "-3"
+        ]
+    },
+    {
+        "abbreviation": "AWDT",
+        "name": "Australian Western Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "AWST",
+        "name": "Australian Western Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "AZOST",
+        "name": "Azores Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +0"
+        ]
+    },
+    {
+        "abbreviation": "AZOT",
+        "name": "Azores Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -1"
+        ]
+    },
+    {
+        "abbreviation": "AZST",
+        "name": "Azerbaijan Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "AZT",
+        "name": "Azerbaijan Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "B",
+        "name": "Bravo Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +2"
+        ]
+    },
+    {
+        "abbreviation": "BNT",
+        "name": "Brunei Darussalam Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "BOT",
+        "name": "Bolivia Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "BRST",
+        "name": "Brasília Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -2"
+        ]
+    },
+    {
+        "abbreviation": "BRT",
+        "name": "Brasília Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "BST",
+        "name": "British Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +1"
+        ]
+    },
+    {
+        "abbreviation": "BST",
+        "name": "Bangladesh Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "BST",
+        "name": "Bougainville Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "BTT",
+        "name": "Bhutan Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "C",
+        "name": "Charlie Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3"
+        ]
+    },
+    {
+        "abbreviation": "CAST",
+        "name": "Casey Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "CAT",
+        "name": "Central Africa Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +2"
+        ]
+    },
+    {
+        "abbreviation": "CCT",
+        "name": "Cocos Islands Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6:30"
+        ]
+    },
+    {
+        "abbreviation": "CDT",
+        "name": "Central Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "CDT",
+        "name": "Cuba Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "CEST",
+        "name": "Central European Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +2"
+        ]
+    },
+    {
+        "abbreviation": "CET",
+        "name": "Central European Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +1"
+        ]
+    },
+    {
+        "abbreviation": "CHADT",
+        "name": "Chatham Island Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +13:45"
+        ]
+    },
+    {
+        "abbreviation": "CHAST",
+        "name": "Chatham Island Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12:45"
+        ]
+    },
+    {
+        "abbreviation": "CHOST",
+        "name": "Choibalsan Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "CHOT",
+        "name": "Choibalsan Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "ChST",
+        "name": "Chamorro Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10"
+        ]
+    },
+    {
+        "abbreviation": "CHUT",
+        "name": "Chuuk Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10"
+        ]
+    },
+    {
+        "abbreviation": "CIDST",
+        "name": "Cayman Islands Daylight Saving Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "CIST",
+        "name": "Cayman Islands Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "CKT",
+        "name": "Cook Island Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -10"
+        ]
+    },
+    {
+        "abbreviation": "CLST",
+        "name": "Chile Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "CLT",
+        "name": "Chile Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "COT",
+        "name": "Colombia Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "CST",
+        "name": "Central Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -6"
+        ]
+    },
+    {
+        "abbreviation": "CST",
+        "name": "China Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "CST",
+        "name": "Cuba Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "CT",
+        "name": "Central Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -6",
+            "-5"
+        ]
+    },
+    {
+        "abbreviation": "CVT",
+        "name": "Cape Verde Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -1"
+        ]
+    },
+    {
+        "abbreviation": "CXT",
+        "name": "Christmas Island Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "D",
+        "name": "Delta Time Zone\nd — Delta Time\nDelta",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "DAVT",
+        "name": "Davis Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "DDUT",
+        "name": "Dumont-d'Urville Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10"
+        ]
+    },
+    {
+        "abbreviation": "E",
+        "name": "Echo Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "EASST",
+        "name": "Easter Island Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "EAST",
+        "name": "Easter Island Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -6"
+        ]
+    },
+    {
+        "abbreviation": "EAT",
+        "name": "Eastern Africa Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3"
+        ]
+    },
+    {
+        "abbreviation": "ECT",
+        "name": "Ecuador Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "EDT",
+        "name": "Eastern Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "EEST",
+        "name": "Eastern European Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3"
+        ]
+    },
+    {
+        "abbreviation": "EET",
+        "name": "Eastern European Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +2"
+        ]
+    },
+    {
+        "abbreviation": "EGST",
+        "name": "Eastern Greenland Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +0"
+        ]
+    },
+    {
+        "abbreviation": "EGT",
+        "name": "East Greenland Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -1"
+        ]
+    },
+    {
+        "abbreviation": "EST",
+        "name": "Eastern Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "ET",
+        "name": "Eastern Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5",
+            "-4"
+        ]
+    },
+    {
+        "abbreviation": "F",
+        "name": "Foxtrot Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "FET",
+        "name": "Further-Eastern European Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3"
+        ]
+    },
+    {
+        "abbreviation": "FJST",
+        "name": "Fiji Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +13"
+        ]
+    },
+    {
+        "abbreviation": "FJT",
+        "name": "Fiji Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "FKST",
+        "name": "Falkland Islands Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "FKT",
+        "name": "Falkland Island Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "FNT",
+        "name": "Fernando de Noronha Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -2"
+        ]
+    },
+    {
+        "abbreviation": "G",
+        "name": "Golf Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "GALT",
+        "name": "Galapagos Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -6"
+        ]
+    },
+    {
+        "abbreviation": "GAMT",
+        "name": "Gambier Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -9"
+        ]
+    },
+    {
+        "abbreviation": "GET",
+        "name": "Georgia Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "GFT",
+        "name": "French Guiana Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "GILT",
+        "name": "Gilbert Island Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "GMT",
+        "name": "Greenwich Mean Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +0"
+        ]
+    },
+    {
+        "abbreviation": "GST",
+        "name": "Gulf Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "GST",
+        "name": "South Georgia Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -2"
+        ]
+    },
+    {
+        "abbreviation": "GYT",
+        "name": "Guyana Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "H",
+        "name": "Hotel Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "HDT",
+        "name": "Hawaii-Aleutian Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -9"
+        ]
+    },
+    {
+        "abbreviation": "HST",
+        "name": "Hawaii Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -10"
+        ]
+    },
+    {
+        "abbreviation": "HKT",
+        "name": "Hong Kong Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "HOVST",
+        "name": "Hovd Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "HOVT",
+        "name": "Hovd Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "I",
+        "name": "India Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "ICT",
+        "name": "Indochina Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "IDT",
+        "name": "Israel Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3"
+        ]
+    },
+    {
+        "abbreviation": "IOT",
+        "name": "Indian Chagos Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "IRDT",
+        "name": "Iran Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4:30"
+        ]
+    },
+    {
+        "abbreviation": "IRKST",
+        "name": "Irkutsk Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "IRKT",
+        "name": "Irkutsk Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "IRST",
+        "name": "Iran Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3:30"
+        ]
+    },
+    {
+        "abbreviation": "IST",
+        "name": "India Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5:30"
+        ]
+    },
+    {
+        "abbreviation": "IST",
+        "name": "Irish Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +1"
+        ]
+    },
+    {
+        "abbreviation": "IST",
+        "name": "Israel Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +2"
+        ]
+    },
+    {
+        "abbreviation": "JST",
+        "name": "Japan Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "K",
+        "name": "Kilo Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10"
+        ]
+    },
+    {
+        "abbreviation": "KGT",
+        "name": "Kyrgyzstan Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "KOST",
+        "name": "Kosrae Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "KRAST",
+        "name": "Krasnoyarsk Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "KRAT",
+        "name": "Krasnoyarsk Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "KST",
+        "name": "Korea Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "KUYT",
+        "name": "Kuybyshev Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "L",
+        "name": "Lima Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "LHDT",
+        "name": "Lord Howe Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "LHST",
+        "name": "Lord Howe Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10:30"
+        ]
+    },
+    {
+        "abbreviation": "LINT",
+        "name": "Line Islands Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +14"
+        ]
+    },
+    {
+        "abbreviation": "M",
+        "name": "Mike Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "MAGST",
+        "name": "Magadan Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "MAGT",
+        "name": "Magadan Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "MART",
+        "name": "Marquesas Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -9:30"
+        ]
+    },
+    {
+        "abbreviation": "MAWT",
+        "name": "Mawson Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "MDT",
+        "name": "Mountain Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -6"
+        ]
+    },
+    {
+        "abbreviation": "MHT",
+        "name": "Marshall Islands Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "MMT",
+        "name": "Myanmar Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6:30"
+        ]
+    },
+    {
+        "abbreviation": "MSD",
+        "name": "Moscow Daylight Time\nMoscow Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "MSK",
+        "name": "Moscow Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3"
+        ]
+    },
+    {
+        "abbreviation": "MST",
+        "name": "Mountain Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -7"
+        ]
+    },
+    {
+        "abbreviation": "MT",
+        "name": "Mountain Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -7",
+            "-6"
+        ]
+    },
+    {
+        "abbreviation": "MUT",
+        "name": "Mauritius Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "MVT",
+        "name": "Maldives Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "MYT",
+        "name": "Malaysia Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "N",
+        "name": "November Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -1"
+        ]
+    },
+    {
+        "abbreviation": "NCT",
+        "name": "New Caledonia Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "NDT",
+        "name": "Newfoundland Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -2:30"
+        ]
+    },
+    {
+        "abbreviation": "NFDT",
+        "name": "Norfolk Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "NFT",
+        "name": "Norfolk Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "NOVST",
+        "name": "Novosibirsk Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "NOVT",
+        "name": "Novosibirsk Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "NPT",
+        "name": "Nepal Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5:45"
+        ]
+    },
+    {
+        "abbreviation": "NRT",
+        "name": "Nauru Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "NST",
+        "name": "Newfoundland Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3:30"
+        ]
+    },
+    {
+        "abbreviation": "NUT",
+        "name": "Niue Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -11"
+        ]
+    },
+    {
+        "abbreviation": "NZDT",
+        "name": "New Zealand Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +13"
+        ]
+    },
+    {
+        "abbreviation": "NZST",
+        "name": "New Zealand Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "O",
+        "name": "Oscar Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -2"
+        ]
+    },
+    {
+        "abbreviation": "OMSST",
+        "name": "Omsk Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "OMST",
+        "name": "Omsk Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "ORAT",
+        "name": "Oral Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "P",
+        "name": "Papa Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "PDT",
+        "name": "Pacific Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -7"
+        ]
+    },
+    {
+        "abbreviation": "PET",
+        "name": "Peru Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "PETST",
+        "name": "Kamchatka Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "PETT",
+        "name": "Kamchatka Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "PGT",
+        "name": "Papua New Guinea Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10"
+        ]
+    },
+    {
+        "abbreviation": "PHOT",
+        "name": "Phoenix Island Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +13"
+        ]
+    },
+    {
+        "abbreviation": "PHT",
+        "name": "Philippine Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "PKT",
+        "name": "Pakistan Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "PMDT",
+        "name": "Pierre & Miquelon Daylight Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -2"
+        ]
+    },
+    {
+        "abbreviation": "PMST",
+        "name": "Pierre & Miquelon Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "PONT",
+        "name": "Pohnpei Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "PST",
+        "name": "Pacific Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -8"
+        ]
+    },
+    {
+        "abbreviation": "PST",
+        "name": "Pitcairn Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -8"
+        ]
+    },
+    {
+        "abbreviation": "PT",
+        "name": "Pacific Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -8",
+            "-7"
+        ]
+    },
+    {
+        "abbreviation": "PWT",
+        "name": "Palau Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "PYST",
+        "name": "Paraguay Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "PYT",
+        "name": "Paraguay Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "PYT",
+        "name": "Pyongyang Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8:30"
+        ]
+    },
+    {
+        "abbreviation": "Q",
+        "name": "Quebec Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "QYZT",
+        "name": "Qyzylorda Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "R",
+        "name": "Romeo Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -5"
+        ]
+    },
+    {
+        "abbreviation": "RET",
+        "name": "Reunion Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "S",
+        "name": "Sierra Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -6"
+        ]
+    },
+    {
+        "abbreviation": "SAKT",
+        "name": "Sakhalin Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "SAMT",
+        "name": "Samara Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "SAST",
+        "name": "South Africa Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +2"
+        ]
+    },
+    {
+        "abbreviation": "SBT",
+        "name": "Solomon Islands Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "SCT",
+        "name": "Seychelles Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +4"
+        ]
+    },
+    {
+        "abbreviation": "SGT",
+        "name": "Singapore Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "SRET",
+        "name": "Srednekolymsk Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "SRT",
+        "name": "Suriname Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "SST",
+        "name": "Samoa Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -11"
+        ]
+    },
+    {
+        "abbreviation": "SYOT",
+        "name": "Syowa Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3"
+        ]
+    },
+    {
+        "abbreviation": "T",
+        "name": "Tango Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -7"
+        ]
+    },
+    {
+        "abbreviation": "TAHT",
+        "name": "Tahiti Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -10"
+        ]
+    },
+    {
+        "abbreviation": "TFT",
+        "name": "French Southern and Antarctic Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "TJT",
+        "name": "Tajikistan Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "TKT",
+        "name": "Tokelau Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +13"
+        ]
+    },
+    {
+        "abbreviation": "TLT",
+        "name": "East Timor Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "TMT",
+        "name": "Turkmenistan Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "TOST",
+        "name": "Tonga Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +14"
+        ]
+    },
+    {
+        "abbreviation": "TOT",
+        "name": "Tonga Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +13"
+        ]
+    },
+    {
+        "abbreviation": "TRT",
+        "name": "Turkey Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +3"
+        ]
+    },
+    {
+        "abbreviation": "TVT",
+        "name": "Tuvalu Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "U",
+        "name": "Uniform Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -8"
+        ]
+    },
+    {
+        "abbreviation": "ULAST",
+        "name": "Ulaanbaatar Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "ULAT",
+        "name": "Ulaanbaatar Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "UTC",
+        "name": "Coordinated Universal Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +0"
+        ]
+    },
+    {
+        "abbreviation": "UYST",
+        "name": "Uruguay Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -2"
+        ]
+    },
+    {
+        "abbreviation": "UYT",
+        "name": "Uruguay Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "UZT",
+        "name": "Uzbekistan Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "V",
+        "name": "Victor Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -9"
+        ]
+    },
+    {
+        "abbreviation": "VET",
+        "name": "Venezuelan Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -4"
+        ]
+    },
+    {
+        "abbreviation": "VLAST",
+        "name": "Vladivostok Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "VLAT",
+        "name": "Vladivostok Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10"
+        ]
+    },
+    {
+        "abbreviation": "VOST",
+        "name": "Vostok Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "VUT",
+        "name": "Vanuatu Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +11"
+        ]
+    },
+    {
+        "abbreviation": "W",
+        "name": "Whiskey Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -10"
+        ]
+    },
+    {
+        "abbreviation": "WAKT",
+        "name": "Wake Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "WARST",
+        "name": "Western Argentine Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -3"
+        ]
+    },
+    {
+        "abbreviation": "WAST",
+        "name": "West Africa Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +2"
+        ]
+    },
+    {
+        "abbreviation": "WAT",
+        "name": "West Africa Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +1"
+        ]
+    },
+    {
+        "abbreviation": "WEST",
+        "name": "Western European Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +1"
+        ]
+    },
+    {
+        "abbreviation": "WET",
+        "name": "Western European Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +0"
+        ]
+    },
+    {
+        "abbreviation": "WFT",
+        "name": "Wallis and Futuna Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +12"
+        ]
+    },
+    {
+        "abbreviation": "WGST",
+        "name": "Western Greenland Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -1"
+        ]
+    },
+    {
+        "abbreviation": "WGT",
+        "name": "Western Greenland Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC -2"
+        ]
+    },
+    {
+        "abbreviation": "WIB",
+        "name": "Western Indonesian Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +7"
+        ]
+    },
+    {
+        "abbreviation": "WIT",
+        "name": "Eastern Indonesian Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "WITA",
+        "name": "Central Indonesian Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +8"
+        ]
+    },
+    {
+        "abbreviation": "WST",
+        "name": "West Samoa Time\nST — Samoa Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +13"
+        ]
+    },
+    {
+        "abbreviation": "WST",
+        "name": "Western Sahara Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +1"
+        ]
+    },
+    {
+        "abbreviation": "WT",
+        "name": "Western Sahara Standard Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +0"
+        ]
+    },
+    {
+        "abbreviation": "X",
+        "name": "X-ray Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -11"
+        ]
+    },
+    {
+        "abbreviation": "Y",
+        "name": "Yankee Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC -12"
+        ]
+    },
+    {
+        "abbreviation": "YAKST",
+        "name": "Yakutsk Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10"
+        ]
+    },
+    {
+        "abbreviation": "YAKT",
+        "name": "Yakutsk Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +9"
+        ]
+    },
+    {
+        "abbreviation": "YAPT",
+        "name": "Yap Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +10"
+        ]
+    },
+    {
+        "abbreviation": "YEKST",
+        "name": "Yekaterinburg Summer Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +6"
+        ]
+    },
+    {
+        "abbreviation": "YEKT",
+        "name": "Yekaterinburg Time",
+        
+        "location": "",
+        "offsets": [
+            "UTC +5"
+        ]
+    },
+    {
+        "abbreviation": "Z",
+        "name": "Zulu Time Zone",
+        
+        "location": "",
+        "offsets": [
+            "UTC +0"
+        ]
+    }
+]
